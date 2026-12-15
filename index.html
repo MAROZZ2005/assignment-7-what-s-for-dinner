@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <div class="brand-logo">
+          <i class="fa-solid fa-utensils"></i>
+        </div>
+        <div class="brand-text">
+          <h1>What's For Dinner</h1>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+      <nav class="header-actions">
+        <button class="icon-link" aria-label="Saved Recipes"><i class="fa-solid fa-bookmark"></i></button>
+        <button class="icon-link" aria-label="Recent"><i class="fa-solid fa-clock-rotate-left"></i></button>
+        <button class="icon-link" aria-label="Settings"><i class="fa-solid fa-gear"></i></button>
+        <img class="avatar" src="avatar-3.jpg" alt="Profile" />
+      </nav>
+    </header>
+
+    <main class="main">
+      <article class="recipe-card">
+        <div class="recipe-media">
+          <img id="mealImage" class="recipe-image" alt="" />
+          <div class="rating-pill">
+            <i class="fa-solid fa-star"></i>
+            <strong id="mealRating"></strong>
+            <span id="mealReviews"></span>
+          </div>
+          <div class="meta-card">
+            <div class="meta-item">
+              <i class="fa-solid fa-clock meta-clock"></i>
+              <span class="meta-label">Prep Time</span>
+              <strong id="mealPrep"></strong>
+            </div>
+            <div class="meta-item">
+              <i class="fa-solid fa-fire-burner meta-cook"></i>
+              <span class="meta-label">Cook Time</span>
+              <strong id="mealCook"></strong>
+            </div>
+            <div class="meta-item">
+              <i class="fa-solid fa-users meta-serve"></i>
+              <span class="meta-label">Servings</span>
+              <strong id="mealServings"></strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="recipe-content">
+          <div class="content-top">
+            <div class="content-heading">
+              <div class="tags">
+                <span class="tag tag-level" id="mealLevel"></span>
+                <span class="tag tag-cuisine" id="mealCuisine"></span>
+              </div>
+              <h2 id="mealName"></h2>
+              <p class="description" id="mealDescription"></p>
+            </div>
+            <div class="top-buttons">
+              <button class="square-btn" aria-label="Save recipe"><i class="fa-solid fa-bookmark"></i></button>
+              <button class="square-btn" aria-label="Share recipe"><i class="fa-solid fa-share-nodes"></i></button>
+            </div>
+          </div>
+
+          <div class="alert" id="mealAlert">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <div>
+              <h3>Extended Preparation Time</h3>
+              <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+            </div>
+          </div>
+
+          <div class="tabs" role="tablist">
+            <button class="tab active" data-tab="ingredients">
+              <i class="fa-solid fa-list-check"></i> Ingredients
+            </button>
+            <button class="tab" data-tab="instructions"><i class="fa-solid fa-book-open"></i> Instructions</button>
+            <button class="tab" data-tab="nutrition"><i class="fa-solid fa-chart-pie"></i> Nutrition</button>
+            <button class="tab" data-tab="tips"><i class="fa-solid fa-lightbulb"></i> Chef's Tips</button>
+          </div>
+
+          <div class="tab-panel" id="tabPanel"></div>
+
+          <div class="footer-action">
+            <button class="try-btn" id="tryBtn"><i class="fa-solid fa-rotate"></i> Try Another Recipe</button>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
